@@ -48,7 +48,7 @@ SoftwareDeploymentTool/
 
 ## Screenshot
 
-Add a screenshot of the application here.
+![Screenshot](images/screenshot.png)
 
 ## Notes
 
