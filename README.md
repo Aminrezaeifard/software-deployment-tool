@@ -48,7 +48,7 @@ SoftwareDeploymentTool/
 
 ## Screenshot
 
-![Screenshot](screenshot.png)
+![Screenshot](Screenshot.png)
 
 ## Notes
 
